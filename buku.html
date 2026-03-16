@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Data Buku</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="sidebar">
+<a href="dashboard.html">Dashboard</a>
+<a href="buku.html">Data Buku</a>
+</div>
+<div class="main">
+<h1>Data Buku</h1>
+<input id="judul" placeholder="Judul Buku">
+<input id="pengarang" placeholder="Pengarang">
+<input id="stok" placeholder="Stok">
+<button onclick="tambah()">Tambah</button>
+<table>
+<thead>
+<tr><th>Judul</th><th>Pengarang</th><th>Stok</th><th>Aksi</th></tr>
+</thead>
+<tbody id="tabel"></tbody>
+</table>
+</div>
+<script src="js/buku.js"></script>
+</body>
+</html>
